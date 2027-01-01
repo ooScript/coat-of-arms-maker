@@ -16,6 +16,7 @@
     "test": "node scripts/embed-art.mjs && tsx --test tests/*.test.ts",
     "preview": "vite preview --host 127.0.0.1",
     "export:assets": "node scripts/embed-art.mjs && tsx scripts/export-assets.tsx",
+    "export:gallery": "npm run export:assets && tsx scripts/export-gallery.ts",
     "offline": "npm run build && node scripts/offline.mjs"
   },
   "dependencies": {

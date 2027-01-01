@@ -1,0 +1,34 @@
+# Plants / Fruit
+
+[All categories](../../) · [Repository](../../../) · [Guide](../../../docs/assets.md) · [Noncommercial license](../../LICENSE) · [Download ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip) · [Parent category](../)
+
+24 original transparent assets. Select an image or name to open its file.
+
+| Original | Name and reference |
+| --- | --- |
+| <a href="acorn.svg"><img src="acorn.svg" height="120" alt="Acorn"></a> | [**Acorn**](acorn.svg)<br>An acorn combines a rounded nut and textured cup, with its short stalk above here. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="grape.svg"><img src="grape.svg" height="120" alt="Grape cluster"></a> | [**Grape cluster**](grape.svg)<br>Grapes are depicted as a cluster, normally with their stem toward the top. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-apple.svg"><img src="nature-apple.svg" height="120" alt="Apple slipped and leaved"></a> | [**Apple slipped and leaved**](nature-apple.svg)<br>Heraldic apples use a rounded fruit, with the stem upward in Society practice. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-pear.svg"><img src="nature-pear.svg" height="120" alt="Pear"></a> | [**Pear**](nature-pear.svg)<br>Pears occur in medieval arms and normally have the stem upward. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-peach.svg"><img src="nature-peach.svg" height="120" alt="Peach"></a> | [**Peach**](nature-peach.svg)<br>A peach appears in the badge of Pechey, who died in 1522. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-cherries.svg"><img src="nature-cherries.svg" height="120" alt="Cherries conjoined"></a> | [**Cherries conjoined**](nature-cherries.svg)<br>Cherries occur in the fifteenth-century canting arms of Cheriton. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-plum.svg"><img src="nature-plum.svg" height="120" alt="Plum"></a> | [**Plum**](nature-plum.svg)<br>Parker records plums in the arms of Butterworth. [Reference](https://www.heraldsnet.org/saitou/parker/Jpglossp.htm) |
+| <a href="nature-quince.svg"><img src="nature-quince.svg" height="120" alt="Quince"></a> | [**Quince**](nature-quince.svg)<br>Quinces are pear-like charges recorded for Bonefeld by Parker. [Reference](https://www.heraldsnet.org/saitou/parker/Jpglossq.htm) |
+| <a href="nature-pomegranate.svg"><img src="nature-pomegranate.svg" height="120" alt="Pomegranate seeded"></a> | [**Pomegranate seeded**](nature-pomegranate.svg)<br>Heraldic pomegranates are split open to expose the seeds. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-strawberry.svg"><img src="nature-strawberry.svg" height="120" alt="Strawberry"></a> | [**Strawberry**](nature-strawberry.svg)<br>Society strawberries have seeds and their leafy cap to chief. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-hazelnut.svg"><img src="nature-hazelnut.svg" height="120" alt="Hazelnut"></a> | [**Hazelnut**](nature-hazelnut.svg)<br>Hazelnuts are medieval charges with the stalk downward. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-ash-keys.svg"><img src="nature-ash-keys.svg" height="120" alt="Ash keys"></a> | [**Ash keys**](nature-ash-keys.svg)<br>Ash keys are winged fruits shown hanging from a branch in Society armory. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-pine-cone.svg"><img src="nature-pine-cone.svg" height="120" alt="Pine cone, stem to base"></a> | [**Pine cone, stem to base**](nature-pine-cone.svg)<br>A pine cone’s stem direction should be specified in blazon. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-pineapple.svg"><img src="nature-pineapple.svg" height="120" alt="New World pineapple"></a> | [**New World pineapple**](nature-pineapple.svg)<br>Society blazon distinguishes this New World fruit from a pine cone. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-poppy-boll.svg"><img src="nature-poppy-boll.svg" height="120" alt="Poppy boll"></a> | [**Poppy boll**](nature-poppy-boll.svg)<br>The poppy seed capsule is a medieval charge with its stalk downward. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-hop-cone.svg"><img src="nature-hop-cone.svg" height="120" alt="Hop cone"></a> | [**Hop cone**](nature-hop-cone.svg)<br>Hop cones appear in Elizabeth Hopton’s fifteenth-century rebus badge. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-garlic.svg"><img src="nature-garlic.svg" height="120" alt="Garlic bulb"></a> | [**Garlic bulb**](nature-garlic.svg)<br>Garlic bulbs occur in canting arms and point upward in Society practice. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-turnip.svg"><img src="nature-turnip.svg" height="120" alt="Turnip"></a> | [**Turnip**](nature-turnip.svg)<br>The medieval heraldic turnip has its leaves upward. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-radish.svg"><img src="nature-radish.svg" height="120" alt="Radish"></a> | [**Radish**](nature-radish.svg)<br>Society armory records radishes with their foliage explicitly blazoned. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-artichoke.svg"><img src="nature-artichoke.svg" height="120" alt="Artichoke"></a> | [**Artichoke**](nature-artichoke.svg)<br>Artichokes in Society heraldry have their stem toward base. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-pea-pod.svg"><img src="nature-pea-pod.svg" height="120" alt="Peapod"></a> | [**Peapod**](nature-pea-pod.svg)<br>Peapods are recorded as independent charges in Society armory. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-clove.svg"><img src="nature-clove.svg" height="120" alt="Clove"></a> | [**Clove**](nature-clove.svg)<br>Cloves occur in the sixteenth-century arms of the Grocers’ Company. [Reference](https://mistholme.com/page/2/?type=fruit) |
+| <a href="nature-mushroom.svg"><img src="nature-mushroom.svg" height="120" alt="Mushroom"></a> | [**Mushroom**](nature-mushroom.svg)<br>Mushrooms are medieval heraldic charges, normally cut off at the stalk. [Reference](https://mistholme.com/?type=fruit) |
+| <a href="nature-morel.svg"><img src="nature-morel.svg" height="120" alt="Morel mushroom"></a> | [**Morel mushroom**](nature-morel.svg)<br>A mushroom’s type may be specified in blazon, including a morel. [Reference](https://mistholme.com/?type=fruit) |
+
+[All categories](../../) · [Repository](../../../) · [Guide](../../../docs/assets.md) · [Noncommercial license](../../LICENSE) · [Download ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip) · [Parent category](../)

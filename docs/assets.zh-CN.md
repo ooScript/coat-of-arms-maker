@@ -2,7 +2,13 @@
 
 # 素材库
 
-[下载素材包 ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)
+**[在 GitHub 浏览全部 655 个素材](../assets/)** · **[下载分类素材包（ZIP）](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip)**
+
+打开[分类目录](../assets/)，例如[动物 → 兽类](../assets/animals/beasts/)或[护盾者 → 神话生物](../assets/supporters/mythical/)。点击图片文件，再用 GitHub 的 **Download raw file** 按钮下载单个原图。
+
+分类 ZIP 保留 `asset-pack/index.html` 浏览页，图片按类别和子类分文件夹存放；`catalog.json` 的 `file` 字段指向相应分类路径。请保留完整目录，以免浏览页链接失效。
+
+[旧版平铺 ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)仍可下载。
 
 1. 下载并解压 ZIP。
 2. 用浏览器打开 `asset-pack/index.html`。
@@ -20,7 +26,7 @@
 
 ## 从源码导出
 
-完成[本地安装](local.zh-CN.md)后运行 `npm run export:assets`，生成包含素材和浏览目录的 `asset-pack/`。
+完成[本地安装](local.zh-CN.md)后，运行 `npm run export:assets`，在 `asset-pack/` 生成原有的平铺素材包。运行 `npm run export:gallery`，则生成可在 GitHub 直接浏览的 `assets/` 分类目录，以及 `asset-pack/by-category/` 分类包。分类 ZIP 解压后仍从 `asset-pack/index.html` 打开。
 
 ## 许可
 

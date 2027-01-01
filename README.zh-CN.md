@@ -13,9 +13,21 @@
 
 ## 素材库
 
-**655 个透明背景素材**，包括 599 个盾面图案和 56 个盾外装饰。解压后打开 `asset-pack/index.html`，即可按分类浏览。
+**[在 GitHub 浏览全部 655 个素材](assets/)** · **[下载分类素材包（ZIP）](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip)** · [素材使用说明](docs/assets.zh-CN.md)
 
-**[下载素材包（ZIP）](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)** · [素材使用说明](docs/assets.zh-CN.md)
+599 个盾面图案、56 个盾外装饰，均为透明背景。点击分类预览，即可浏览原图。
+
+| [![动物](docs/images/gallery/animals.webp)](assets/animals/)<br>[动物 · 130](assets/animals/) | [![神话生物](docs/images/gallery/mythical.webp)](assets/mythical/)<br>[神话生物 · 24](assets/mythical/) |
+| :---: | :---: |
+| [![人物](docs/images/gallery/people.webp)](assets/people/)<br>[人物 · 22](assets/people/) | [![信仰](docs/images/gallery/faith.webp)](assets/faith/)<br>[信仰 · 14](assets/faith/) |
+| [![植物](docs/images/gallery/plants.webp)](assets/plants/)<br>[植物 · 108](assets/plants/) | [![武器与盔甲](docs/images/gallery/armory.webp)](assets/armory/)<br>[武器与盔甲 · 74](assets/armory/) |
+| [![物品](docs/images/gallery/objects.webp)](assets/objects/)<br>[物品 · 81](assets/objects/) | [![工具](docs/images/gallery/tools.webp)](assets/tools/)<br>[工具 · 41](assets/tools/) |
+| [![十字](docs/images/gallery/crosses.webp)](assets/crosses/)<br>[十字 · 29](assets/crosses/) | [![几何图形](docs/images/gallery/shapes.webp)](assets/shapes/)<br>[几何图形 · 19](assets/shapes/) |
+| [![建筑](docs/images/gallery/buildings.webp)](assets/buildings/)<br>[建筑 · 21](assets/buildings/) | [![天空与大地](docs/images/gallery/sky-and-land.webp)](assets/sky-and-land/)<br>[天空与大地 · 16](assets/sky-and-land/) |
+| [![航海](docs/images/gallery/seafaring.webp)](assets/seafaring/)<br>[航海 · 20](assets/seafaring/) | [![头盔](docs/images/gallery/helm.webp)](assets/helm/)<br>[头盔 · 6](assets/helm/) |
+| [![盔饰](docs/images/gallery/crest.webp)](assets/crest/)<br>[盔饰 · 13](assets/crest/) | [![冠饰](docs/images/gallery/coronet.webp)](assets/coronet/)<br>[冠饰 · 8](assets/coronet/) |
+| [![盔绳](docs/images/gallery/torse.webp)](assets/torse/)<br>[盔绳 · 5](assets/torse/) | [![盔幔](docs/images/gallery/mantling.webp)](assets/mantling/)<br>[盔幔 · 3](assets/mantling/) |
+| [![护盾者](docs/images/gallery/supporters.webp)](assets/supporters/)<br>[护盾者 · 18](assets/supporters/) | [![基座](docs/images/gallery/compartment.webp)](assets/compartment/)<br>[基座 · 3](assets/compartment/) |
 
 ## 在本地运行
 

@@ -1,0 +1,25 @@
+# Objects / Clothing
+
+[All categories](../../) · [Repository](../../../) · [Guide](../../../docs/assets.md) · [Noncommercial license](../../LICENSE) · [Download ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip) · [Parent category](../)
+
+15 original transparent assets. Select an image or name to open its file.
+
+| Original | Name and reference |
+| --- | --- |
+| <a href="craft-belt.svg"><img src="craft-belt.svg" height="120" alt="Buckled belt"></a> | [**Buckled belt**](craft-belt.svg)<br>Leather belts occur in several medieval arrangements, including a loose loop suspended from the buckle. [Reference](https://mistholme.com/dictionary/belt/) |
+| <a href="craft-breeches.svg"><img src="craft-breeches.svg" height="120" alt="Pair of breeches"></a> | [**Pair of breeches**](craft-breeches.svg)<br>Breeches appear in the canting arms of van Abbenbroeke and are displayed from the front. [Reference](https://mistholme.com/dictionary/breeches/) |
+| <a href="craft-chemise.svg"><img src="craft-chemise.svg" height="120" alt="Linen chemise"></a> | [**Linen chemise**](craft-chemise.svg)<br>The chemise is a shirtlike garment found as a sixteenth-century charge, shown facing forward. [Reference](https://mistholme.com/dictionary/chemise/) |
+| <a href="craft-habit.svg"><img src="craft-habit.svg" height="120" alt="Monk’s habit"></a> | [**Monk’s habit**](craft-habit.svg)<br>A hooded and girdled monastic robe is accepted in Society armory as a historical garment. [Reference](https://mistholme.com/dictionary/habit-monks/) |
+| <a href="craft-jester-cap.svg"><img src="craft-jester-cap.svg" height="120" alt="Jester’s cap"></a> | [**Jester’s cap**](craft-jester-cap.svg)<br>The bell-tipped fool’s cap is an accepted Society charge derived from historical headwear. [Reference](https://mistholme.com/dictionary/hat/) |
+| <a href="craft-hood.svg"><img src="craft-hood.svg" height="120" alt="Monk’s hood"></a> | [**Monk’s hood**](craft-hood.svg)<br>The enclosed monk’s hood is a documented charge, conventionally facing heraldic dexter. [Reference](https://mistholme.com/dictionary/hood/) |
+| <a href="craft-hose.svg"><img src="craft-hose.svg" height="120" alt="Hose"></a> | [**Hose**](craft-hose.svg)<br>A single stocking or hose appears as a canting charge from the thirteenth century. [Reference](https://mistholme.com/dictionary/hose/) |
+| <a href="craft-jerkin.svg"><img src="craft-jerkin.svg" height="120" alt="Sleeveless jerkin"></a> | [**Sleeveless jerkin**](craft-jerkin.svg)<br>The fitted sleeveless jerkin is accepted in Society heraldry as a sixteenth-century garment. [Reference](https://mistholme.com/dictionary/jerkin/) |
+| <a href="craft-mantle.svg"><img src="craft-mantle.svg" height="120" alt="Ceremonial mantle"></a> | [**Ceremonial mantle**](craft-mantle.svg)<br>The Merchant Taylors’ arms include a mantle, conventionally shown slightly open from the front. [Reference](https://mistholme.com/dictionary/mantle/) |
+| <a href="craft-theatre-mask.svg"><img src="craft-theatre-mask.svg" height="120" alt="Theatrical mask"></a> | [**Theatrical mask**](craft-theatre-mask.svg)<br>A Greek comedy mask is accepted in Society armory and is shown face-on with exaggerated features. [Reference](https://mistholme.com/dictionary/mask/) |
+| <a href="craft-maunch.svg"><img src="craft-maunch.svg" height="120" alt="Maunch sleeve"></a> | [**Maunch sleeve**](craft-maunch.svg)<br>The highly stylized sleeve is an ancient heraldic charge, with its wrist to dexter and elbow lowered. [Reference](https://mistholme.com/dictionary/maunch/) |
+| <a href="craft-slipper.svg"><img src="craft-slipper.svg" height="120" alt="Medieval slipper"></a> | [**Medieval slipper**](craft-slipper.svg)<br>The low shoe is a medieval canting charge and normally has its toe facing heraldic dexter. [Reference](https://mistholme.com/dictionary/shoe/) |
+| <a href="craft-boot.svg"><img src="craft-boot.svg" height="120" alt="Long boot"></a> | [**Long boot**](craft-boot.svg)<br>Long boots occur as named charges in fifteenth-century arms, with the toe toward heraldic dexter. [Reference](https://mistholme.com/dictionary/shoe/) |
+| <a href="craft-pilgrims-scrip.svg"><img src="craft-pilgrims-scrip.svg" height="120" alt="Pilgrim’s scrip"></a> | [**Pilgrim’s scrip**](craft-pilgrims-scrip.svg)<br>A broad shoulder strap carries this flap-front pilgrim satchel; Palmer arms use the charge in the late fifteenth century. [Reference](https://mistholme.com/dictionary/scrip-purse/) |
+| <a href="craft-arming-buckle.svg"><img src="craft-arming-buckle.svg" height="120" alt="Lozenge arming buckle"></a> | [**Lozenge arming buckle**](craft-arming-buckle.svg)<br>A tongue crosses the open diamond frame of an arming buckle; buckles occur in Malet arms around 1275. [Reference](https://mistholme.com/dictionary/buckle/) |
+
+[All categories](../../) · [Repository](../../../) · [Guide](../../../docs/assets.md) · [Noncommercial license](../../LICENSE) · [Download ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip) · [Parent category](../)

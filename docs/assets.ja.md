@@ -2,7 +2,13 @@
 
 # 素材をダウンロードして探す
 
-[素材655点をダウンロード（ZIP）](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)。
+**[GitHubで全655点を見る](../assets/)** · **[カテゴリー別素材集をダウンロード（ZIP）](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip)**
+
+[カテゴリー別フォルダー](../assets/)から、たとえば[動物 → 獣類](../assets/animals/beasts/)や[サポーター → 神話の生き物](../assets/supporters/mythical/)を開けます。画像ファイルを選び、GitHubの **Download raw file** ボタンで元画像を1点ずつダウンロードできます。
+
+カテゴリー別ZIPにも `asset-pack/index.html` の閲覧ページが含まれます。画像は種類・サブカテゴリー別のフォルダーに入り、`catalog.json` の `file` フィールドはその分類パスを示します。リンクが切れないようフォルダー全体を保管してください。
+
+[従来のフラット構成のZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)も引き続きダウンロードできます。
 
 1. ZIPファイルをダウンロードして展開します。
 2. `asset-pack/index.html` をブラウザーで開きます。
@@ -14,7 +20,7 @@
 
 エディターの **Charges** で図柄を追加し、**All parts** で外飾りを探せます。操作画面は英語です。色・位置・大きさを調整したら、**Download → PNG** または **SVG** で保存します。カラーイラストはSVG内でもラスター画像として埋め込まれます。**Download → Project** で編集可能なJSONファイルを保存し、**Open project** で再編集できます。
 
-ソースコードから素材集を作る場合は[ローカル利用の手順](local.ja.md)に沿って `npm ci` で依存パッケージをインストールし、`npm run export:assets` を実行してください。`asset-pack/` に出力されます。自分で取り込んだ画像は公開素材集には含まれません。
+[ローカル利用の手順](local.ja.md)に沿って `npm ci` で依存パッケージをインストールしてください。`npm run export:assets` は従来のフラット構成の素材集を `asset-pack/` に出力します。`npm run export:gallery` はGitHubで閲覧できる分類フォルダーを `assets/` に、カテゴリー別素材集を `asset-pack/by-category/` に出力します。カテゴリー別ZIPの展開後は `asset-pack/index.html` を開きます。自分で取り込んだ画像は公開素材集には含まれません。
 
 ## ライセンス
 

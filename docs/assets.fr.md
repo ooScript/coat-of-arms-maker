@@ -2,7 +2,13 @@
 
 # Télécharger et parcourir les éléments graphiques
 
-[Télécharger les 655 éléments (ZIP)](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip).
+**[Voir les 655 éléments sur GitHub](../assets/)** · **[Télécharger par catégorie (ZIP)](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip)**
+
+Parcourez les [dossiers par catégorie](../assets/), par exemple [animaux → bêtes](../assets/animals/beasts/) ou [supports → créatures mythiques](../assets/supporters/mythical/). Ouvrez un fichier image, puis cliquez sur **Download raw file** dans GitHub pour télécharger cet original.
+
+Le ZIP par catégorie conserve le catalogue `asset-pack/index.html` et range les images dans des dossiers par famille et sous-catégorie. Chaque champ `file` de `catalog.json` indique le chemin de sa catégorie. Conservez le dossier complet pour préserver les liens.
+
+Le [ZIP original sans sous-dossiers](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip) reste disponible.
 
 1. Téléchargez puis décompressez l’archive ZIP.
 2. Ouvrez `asset-pack/index.html` dans votre navigateur.
@@ -14,7 +20,7 @@ Le paquet contient 599 figures pour l’écu (177 illustrations en couleur et 42
 
 Dans l’éditeur, ouvrez **Charges** pour ajouter des figures et **All parts** pour trouver les ornements extérieurs. L’interface est en anglais. Modifiez les couleurs, la position et la taille, puis enregistrez avec **Download → PNG** ou **SVG**. Les illustrations en couleur restent des images matricielles intégrées au SVG. **Download → Project** enregistre le projet JSON modifiable ; **Open project** permet de le reprendre.
 
-Pour générer le paquet depuis les sources, suivez le [guide local](local.fr.md), installez les dépendances avec `npm ci` et lancez `npm run export:assets`. Le résultat se trouve dans `asset-pack/`. Vos images importées ne font pas partie du paquet public.
+Suivez le [guide local](local.fr.md) et installez les dépendances avec `npm ci`. `npm run export:assets` génère le paquet original sans sous-dossiers dans `asset-pack/`. `npm run export:gallery` crée les dossiers consultables sur GitHub dans `assets/` et le paquet par catégorie dans `asset-pack/by-category/`. Après décompression du ZIP par catégorie, ouvrez `asset-pack/index.html`. Vos images importées ne font pas partie du paquet public.
 
 ## Licence
 

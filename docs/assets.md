@@ -2,7 +2,13 @@
 
 # Asset library
 
-[Download the asset pack ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip)
+**[Browse all 655 assets on GitHub](../assets/)** · **[Download by category (ZIP)](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets-by-category.zip)**
+
+Browse the [category folders](../assets/), such as [animals → beasts](../assets/animals/beasts/) or [supporters → mythical](../assets/supporters/mythical/). Select an image file, then use GitHub’s **Download raw file** button to save that individual original.
+
+The category ZIP keeps the `asset-pack/index.html` browser and groups images into family/subcategory folders. Each `file` value in `catalog.json` points to its category path. Keep the whole folder together so the catalog links work.
+
+The [original flat ZIP](https://github.com/ooScript/coat-of-arms-maker/releases/download/v2.0.0/coat-of-arms-assets.zip) remains available.
 
 1. Download and unzip the archive.
 2. Open `asset-pack/index.html` in your browser.
@@ -20,7 +26,7 @@ Open **Charges** for shield figures, or the exterior libraries for supporters, h
 
 ## Export the pack from source
 
-Follow [local setup](local.md), then run `npm run export:assets`. This creates `asset-pack/` with the files and browsable catalog described above.
+Follow [local setup](local.md), then run `npm run export:assets` to create the original flat pack in `asset-pack/`. Run `npm run export:gallery` to generate the browsable GitHub folders in `assets/` and the category pack in `asset-pack/by-category/`. The category ZIP opens at `asset-pack/index.html` after extraction.
 
 ## License
 

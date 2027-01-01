@@ -1,0 +1,34 @@
+{
+  "name": "coat-of-arms-editor",
+  "version": "2.0.0",
+  "private": true,
+  "imports": {
+    "#editor-art": "./src/art-data.ts"
+  },
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Free noncommercial heraldry editor with original flat illustrations, vector charges, and transparent export.",
+  "homepage": "https://coatofarmsmaker.org/coat-of-arms-editor",
+  "repository": "github:ooScript/coat-of-arms-maker",
+  "scripts": {
+    "dev": "node scripts/embed-art.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/embed-art.mjs && tsc --noEmit && vite build",
+    "test": "node scripts/embed-art.mjs && tsx --test tests/*.test.ts",
+    "preview": "vite preview --host 127.0.0.1",
+    "export:assets": "node scripts/embed-art.mjs && tsx scripts/export-assets.tsx",
+    "offline": "npm run build && node scripts/offline.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.543.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0"
+  }
+}

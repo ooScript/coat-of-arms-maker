@@ -1,0 +1,8 @@
+# Keep generated outputs and local files out of the editor distribution.
+node_modules/
+dist/
+.DS_Store
+.env*
+*.log
+src/art-data.ts
+asset-pack/

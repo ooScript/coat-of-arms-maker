@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Host the standalone React studio, follow its local workspace theme and link to the website. Vite supplies the module from main.tsx. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Coat of Arms Editor · Free Heraldry Studio</title>
+    <meta
+      name="description"
+      content="Design a custom shield and download your coat of arms as a PNG, SVG or editable project in your browser."
+    />
+    <style>
+      body {
+        margin: 0;
+        --page: #f5f7fb;
+        --title: #172137;
+        --copy: #556275;
+        --link: #304dc1;
+        background: var(--page);
+        color: var(--title);
+        font-family: system-ui, sans-serif;
+      }
+      body:has(.cae[data-theme='dark']) {
+        --page: #101724;
+        --title: #f3f5ff;
+        --copy: #aab8ce;
+        --link: #bfcdff;
+      }
+      main {
+        max-width: 1400px;
+        padding: 0 2.5% 24px;
+        margin: auto;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        padding: 23px 0;
+      }
+      h1 {
+        font:
+          650 clamp(21px, 2.2vw, 30px)/1.15 system-ui,
+          sans-serif;
+        letter-spacing: -0.035em;
+        margin: 0 0 6px;
+      }
+      p {
+        font-size: 13px;
+        color: var(--copy);
+        margin: 0;
+      }
+      a {
+        color: var(--link);
+        text-decoration: none;
+        font-size: 14px;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      @media (max-width: 650px) {
+        header {
+          padding: 14px 0;
+        }
+        header p {
+          display: none;
+        }
+        header a {
+          max-width: 96px;
+          font-size: 12px;
+          text-align: right;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Coat of Arms Editor</h1>
+          <p>Free for noncommercial use. Your draft stays in this browser.</p>
+        </div>
+        <a href="https://coatofarmsmaker.org/" target="_blank" rel="noopener noreferrer"
+          >Coat of Arms Maker ↗</a
+        >
+      </header>
+      <div id="root"></div>
+      <p style="margin: 14px auto 0; line-height: 1.6">
+        Noncommercial use only. Choose Download → Project to keep your editable layers.
+        <a href="https://coatofarmsmaker.org/" target="_blank" rel="noopener noreferrer"
+          >Design guides and AI artwork ↗</a
+        >
+      </p>
+    </main>
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>

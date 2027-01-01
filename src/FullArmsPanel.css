@@ -1,0 +1,335 @@
+/* Outer sets use the same wrapping, responsive previews and selected indicator as template cards.
+   Supporter tiles identify the first matching full template in the Templates filter.
+   Formal part galleries, selected-style reveal and counted subject filters keep originals discoverable without editing the design.
+   A shared supporter grid keeps add, replace and facing actions accessible above either side.
+   Styles exterior browsing and shared contextual ornament controls from FullArmsPanel.tsx.
+   Editor tokens and viewport width produce compact inspector controls, mobile library
+   adjustments, explicit remove/restore actions and responsive ornament grids. See src/README.md. */
+.cae .cae-mode,
+.cae .cae-part-colors,
+.cae .cae-part-title {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.cae .cae-mode {
+  background: var(--inset);
+  padding: 3px;
+  border-radius: 9px;
+  margin-bottom: 12px;
+  border: 1px solid var(--line);
+}
+.cae .cae-mode button,
+.cae .cae-part-title button {
+  font-size: 12px;
+  padding: 7px 3px;
+  min-height: 34px;
+  gap: 4px;
+  white-space: nowrap;
+}
+.cae .cae-mode button {
+  flex: 1;
+}
+.cae .cae-sets .cae-tile {
+  cursor: pointer;
+  white-space: normal;
+}
+.cae .cae-mode button[aria-pressed='true'] {
+  background: var(--base);
+  color: var(--accent);
+  border-color: var(--edge);
+  box-shadow: 0 2px 4px #13224b0a;
+}
+.cae .cae-exterior p {
+  margin: 8px 0 12px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.cae .cae-exterior h4 {
+  color: var(--ink);
+  font-size: 13px;
+  margin: 16px 0 6px;
+  font-weight: 600;
+}
+.cae .cae-exterior .cae-linked-help {
+  margin: 4px 0 10px;
+  color: var(--secondary);
+}
+.cae .cae-exterior p a {
+  color: var(--accent);
+  padding: 0;
+  font-size: inherit;
+}
+.cae .cae-part-title button {
+  border-color: var(--line);
+}
+.cae .cae-part-title {
+  margin: 11px 0 6px;
+  font-size: 13px;
+  min-height: 36px;
+}
+.cae .cae-part-title strong {
+  margin-right: auto;
+  font-weight: 600;
+}
+.cae .cae-part-title button {
+  padding-inline: 6px;
+}
+.cae .cae-support-target {
+  position: sticky;
+  top: -14px;
+  background: var(--base);
+  z-index: 2;
+  padding: 5px 0 8px;
+}
+.cae .cae-support-target .cae-part-title {
+  margin: 0;
+  flex-wrap: wrap;
+}
+.cae .cae-support-target button,
+.cae .cae-facing button {
+  font-size: 12px;
+  min-height: 34px;
+  padding: 5px 7px;
+  border-color: var(--line);
+  gap: 5px;
+}
+.cae .cae-facing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+.cae .cae-quick-facing {
+  display: none;
+}
+.cae .cae-ornament-choices[aria-label='Supporters'] button {
+  overflow-wrap: anywhere;
+  padding-inline: 0;
+}
+.cae .cae-ornament-choices {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cae .cae-ornament-choices[aria-label='Bases'],
+.cae .cae-ornament-choices[aria-label='Torse'] {
+  grid-template-columns: minmax(0, 1fr);
+}
+.cae .cae-ornament-choices button {
+  flex-direction: column;
+  font-size: 11px;
+  line-height: 1.18;
+  padding: 6px 2px;
+  background: var(--tile);
+  color: var(--secondary);
+  gap: 5px;
+  border-color: var(--line);
+}
+.cae .cae-ornament-choices .cae-template-credit {
+  max-width: 100%;
+  min-height: 2.5em;
+  padding-inline: 3px;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.25;
+}
+.cae .cae-ornament-choices svg {
+  width: 94%;
+  height: 54px;
+}
+.cae .cae-ornament-choices[aria-label='Supporters'] svg {
+  height: 82px;
+}
+.cae .cae-ornament-choices[aria-label='Bases'] svg {
+  height: 32px;
+}
+.cae .cae-ornament-choices[aria-label='Torse'] svg {
+  height: 42px;
+}
+.cae .cae-exterior button[aria-pressed='true'] {
+  color: var(--accent);
+  border-color: var(--edge);
+  background: var(--selected);
+}
+.cae .cae-part-colors {
+  margin: 10px 0;
+  gap: 10px;
+}
+.cae .cae-part-colors label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1;
+  color: var(--secondary);
+  font-size: 12px;
+}
+.cae .cae-part-colors input {
+  width: 34px;
+  height: 32px;
+  border: 1px solid var(--border);
+  padding: 2px;
+  background: var(--base);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.cae .cae-adjust {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 46px minmax(0, 1fr) 38px;
+  font-size: 12px;
+  min-height: 32px;
+  color: var(--secondary);
+  gap: 6px;
+}
+.cae .cae-adjust input {
+  width: 100%;
+  accent-color: var(--primary);
+}
+.cae .cae-adjust span {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.cae .cae-reset-part {
+  padding-inline: 0;
+  font-size: 12px;
+  color: var(--accent);
+}
+@media (max-width: 740px) {
+  .cae .cae-mode button,
+  .cae .cae-part-title button {
+    min-height: 40px;
+  }
+  .cae .cae-adjust {
+    min-height: 38px;
+  }
+  .cae .cae-ornament-choices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* The library retains adjustments on narrow screens where the right inspector is hidden. */
+.cae .cae-library-adjustments {
+  display: none;
+}
+.cae .cae-ornament-controls p {
+  margin: 6px 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+.cae .cae-supporter-link-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cae .cae-ornament-controls .cae-linked-help {
+  font-size: 12px;
+  color: var(--secondary);
+  line-height: 1.35;
+  margin: 0;
+}
+.cae .cae-link-supporters,
+.cae .cae-show-part,
+.cae .cae-remove-part {
+  border-color: var(--line);
+  font-size: 12px;
+  min-height: 34px;
+  padding: 6px 8px;
+  gap: 5px;
+}
+.cae .cae-link-supporters[aria-pressed='true'] {
+  color: var(--accent);
+  border-color: var(--edge);
+  background: var(--selected);
+}
+.cae .cae-ornament-controls .cae-part-colors label {
+  min-width: 0;
+}
+.cae .cae-ornament-controls .cae-part-colors input {
+  flex: 0 0 34px;
+}
+.cae .cae-ornament-controls .cae-reset-part {
+  gap: 5px;
+  white-space: normal;
+  text-align: left;
+}
+@media (max-width: 960px) {
+  .cae .cae-restore-tip { display: none; }
+  .cae .cae-library-adjustments {
+    display: block;
+  }
+  .cae .cae-support-target {
+    top: -12px;
+  }
+  .cae .cae-support-target button,
+  .cae .cae-facing button {
+    min-height: 40px;
+  }
+  .cae .cae-quick-facing {
+    display: block;
+    margin-top: 4px;
+  }
+  .cae .cae-quick-facing .cae-facing {
+    margin: 0;
+  }
+  .cae .cae-library-adjustments .cae-facing {
+    display: none;
+  }
+}
+
+.cae .cae-remove-part {
+  margin-top: 8px;
+  white-space: normal;
+  text-align: left;
+}
+@media (max-width: 960px) {
+  .cae .cae-show-part,
+  .cae .cae-remove-part {
+    min-height: 40px;
+  }
+}
+
+/* Wrapped subject buttons fit a narrow library without truncating labels or counts. */
+.cae .cae-ornament-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0 0 12px;
+}
+.cae .cae-ornament-filters button {
+  min-height: 34px;
+  padding: 5px 7px;
+  gap: 5px;
+  border-color: var(--line);
+  color: var(--secondary);
+  font-size: 11px;
+  line-height: 1.3;
+}
+.cae .cae-ornament-filters span {
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+  opacity: .8;
+}
+.cae .cae-mode button {
+  min-width: 0;
+  white-space: normal;
+}
+.cae .cae-ornament-choices button {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 960px) {
+  .cae .cae-ornament-filters button {
+    min-height: 40px;
+  }
+}
+
+/* A direct reveal reaches any selected template figure even after a subject filter. */
+.cae .cae-gallery-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; color: var(--muted); font-size: 11px; }
+.cae .cae-gallery-summary button { min-height: 34px; padding: 5px 7px; font-size: 11px; white-space: normal; color: var(--accent); border-color: var(--line); }
+.cae .cae-ornament-choices button { scroll-margin-block: 120px 20px; }
+.cae .cae-ornament-choices[aria-label='Torse'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cae .cae-ornament-choices[aria-label='Coronets'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 960px) { .cae .cae-gallery-summary button { min-height: 40px; } }
